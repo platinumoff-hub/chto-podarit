@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Что подарить? Идеи подарков для родных и близких</title>
+<meta name="description" content="Выберите, кому дарите, бюджет и увлечения – и получите идеи подарков.">
+<meta name="theme-color" content="#0f3b32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='11' width='26' height='19' rx='3' fill='%23c9324a'/%3E%3Cpath d='M14 11h4v19h-4z' fill='%23f0c05a'/%3E%3Cpath d='M16 11C8 11 7 3 12 3s4 8 4 8 -1-8 4-8 4 8-4 8z' fill='none' stroke='%23f0c05a' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Что подарить?</h1>
+    <p>Расскажите о человеке, а мы предложим, чем его порадовать.</p>
+  </header>
+
+  <form class="box" id="form">
+    <svg class="bow" viewBox="0 0 160 80" aria-hidden="true">
+      <path d="M80 44C62 8 22 2 18 24s34 30 62 20ZM80 44c18-36 58-42 62-20s-34 30-62 20Z" fill="#c9324a" stroke="#97203a" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M76 46 50 78l16-4 6 6 14-32ZM84 46l26 32-16-4-6 6-14-32Z" fill="#c9324a"/>
+      <rect x="68" y="32" width="24" height="24" rx="8" fill="#a9263d"/>
+    </svg>
+
+    <fieldset>
+      <legend>Кому дарим?</legend>
+      <div class="chips" id="who"></div>
+    </fieldset>
+
+    <fieldset id="ageBox" hidden>
+      <legend>Сколько лет ребёнку?</legend>
+      <div class="chips" id="age"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Бюджет до</legend>
+      <div class="chips" id="budget"></div>
+      <label class="own" id="ownBox" hidden>Своя сумма, ₽
+        <input type="number" id="own" min="500" step="100" inputmode="numeric" placeholder="7000">
+      </label>
+    </fieldset>
+
+    <label class="field">Чем увлекается? <span>Можно не писать</span>
+      <textarea id="hobby" rows="2" maxlength="200" placeholder="Например: любит дачу и чай, косметику не дарить"></textarea>
+    </label>
+
+    <button type="submit" class="main">Подобрать подарки</button>
+  </form>
+
+  <section id="results" hidden aria-labelledby="resultsTitle">
+    <h2 id="resultsTitle" tabindex="-1">Вот что можно подарить</h2>
+    <p class="note" id="note" aria-live="polite"></p>
+    <ul class="tags" id="list"></ul>
+    <button type="button" class="more" id="more">Показать ещё идеи</button>
+  </section>
+
+  <section id="favs" hidden>
+    <h2>Отложенные идеи</h2>
+    <ul class="tags" id="favList"></ul>
+  </section>
+
+  <footer>Цены примерные. Точную стоимость и наличие проверяйте в магазине.</footer>
+</main>
+
+<script src="gifts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
